@@ -1,0 +1,817 @@
+{
+  "meta": {
+    "name": "Glebe Road, Forest Hall, NE12",
+    "source": "Brunton Residential Floorplan",
+    "totalAreaSqM": 83.4,
+    "totalAreaSqFt": 897.6,
+    "units": "metres",
+    "coordinateSystem": "X right (0..5.68), Z rear-to-front (0..7.32, bay to 7.92), Y up",
+    "wallHeight": 2.7,
+    "slabThickness": 0.2,
+    "extWallThickness": 0.2,
+    "intWallThickness": 0.1,
+    "finishesSource": "Brunton Residential listing photos (OnTheMarket 20856194) - fixed fixtures and real finishes only, no staging",
+    "presentation": "true-to-listing: no pool, no staging furniture, no decorative extras"
+  },
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground Floor",
+      "elevation": 0,
+      "ceilingHeight": 2.7,
+      "areaSqM": 41.8
+    },
+    {
+      "id": "first",
+      "name": "First Floor",
+      "elevation": 2.9,
+      "ceilingHeight": 2.7,
+      "areaSqM": 41.6
+    }
+  ],
+  "rooms": [
+    {
+      "id": "kitchen_diner",
+      "name": "Kitchen/Diner",
+      "floor": "ground",
+      "printedDim": "3.67m x 5.68m (12' x 18'8\")",
+      "bounds": {
+        "x0": 0,
+        "z0": 0,
+        "x1": 5.68,
+        "z1": 3.67
+      },
+      "floorMaterial": "grey_stone_tile_kitchen__dark_oak_laminate_dining",
+      "cameraStart": {
+        "pos": [
+          1.7,
+          1.62,
+          3.25
+        ],
+        "lookAt": [
+          3.6,
+          1.15,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": "living_room",
+      "name": "Living Room",
+      "floor": "ground",
+      "printedDim": "4.15m x 3.75m (13'7\" x 12'4\")",
+      "bounds": {
+        "x0": 0,
+        "z0": 3.77,
+        "x1": 3.75,
+        "z1": 7.32
+      },
+      "bayPolygon": [
+        [
+          0.93,
+          7.32
+        ],
+        [
+          1.43,
+          7.92
+        ],
+        [
+          2.29,
+          7.92
+        ],
+        [
+          2.8,
+          7.32
+        ]
+      ],
+      "floorMaterial": "dark_oak_laminate",
+      "cameraStart": {
+        "pos": [
+          0.75,
+          1.58,
+          4.35
+        ],
+        "lookAt": [
+          2.9,
+          1.2,
+          6.6
+        ]
+      }
+    },
+    {
+      "id": "entrance_hall",
+      "name": "Entrance Hall",
+      "floor": "ground",
+      "printedDim": "1.83m x 3.55m",
+      "bounds": {
+        "x0": 3.85,
+        "z0": 3.77,
+        "x1": 5.68,
+        "z1": 7.32
+      },
+      "floorMaterial": "dark_oak_laminate",
+      "cameraStart": {
+        "pos": [
+          4.25,
+          1.58,
+          7.0
+        ],
+        "lookAt": [
+          4.95,
+          1.35,
+          4.1
+        ]
+      }
+    },
+    {
+      "id": "rear_bedroom",
+      "name": "Rear Bedroom",
+      "floor": "first",
+      "printedDim": "3.39m x 3.30m (11'1\" x 10'10\")",
+      "bounds": {
+        "x0": 0,
+        "z0": 0,
+        "x1": 3.3,
+        "z1": 3.39
+      },
+      "floorMaterial": "bare_floorboards_stripped",
+      "cameraStart": {
+        "pos": [
+          2.85,
+          4.48,
+          3.0
+        ],
+        "lookAt": [
+          1.25,
+          4.0,
+          0.05
+        ]
+      }
+    },
+    {
+      "id": "master_bedroom",
+      "name": "Master Bedroom",
+      "floor": "first",
+      "printedDim": "3.83m x 3.30m (12'7\" x 10'10\")",
+      "bounds": {
+        "x0": 0,
+        "z0": 3.49,
+        "x1": 3.3,
+        "z1": 7.32
+      },
+      "floorMaterial": "grey_carpet",
+      "cameraStart": {
+        "pos": [
+          1.65,
+          4.5,
+          4.0
+        ],
+        "lookAt": [
+          1.35,
+          4.0,
+          7.2
+        ]
+      }
+    },
+    {
+      "id": "shower_room",
+      "name": "Shower Room",
+      "floor": "first",
+      "printedDim": "2.24m x 2.28m (7'4\" x 7'6\")",
+      "bounds": {
+        "x0": 3.4,
+        "z0": 0,
+        "x1": 5.68,
+        "z1": 2.24
+      },
+      "floorMaterial": "grey_wood_effect_flooring",
+      "cameraStart": {
+        "pos": [
+          3.78,
+          4.5,
+          2.02
+        ],
+        "lookAt": [
+          5.25,
+          3.95,
+          0.45
+        ]
+      }
+    },
+    {
+      "id": "box_bedroom",
+      "name": "Front Box Bedroom",
+      "floor": "first",
+      "printedDim": "2.44m x 2.28m (8' x 7'6\")",
+      "bounds": {
+        "x0": 3.4,
+        "z0": 4.88,
+        "x1": 5.68,
+        "z1": 7.32
+      },
+      "floorMaterial": "grey_carpet",
+      "cameraStart": {
+        "pos": [
+          4.55,
+          4.48,
+          5.25
+        ],
+        "lookAt": [
+          4.6,
+          4.0,
+          7.2
+        ]
+      }
+    },
+    {
+      "id": "landing",
+      "name": "Landing",
+      "floor": "first",
+      "printedDim": "2.28m x 2.44m",
+      "bounds": {
+        "x0": 3.4,
+        "z0": 2.34,
+        "x1": 5.68,
+        "z1": 4.78
+      },
+      "floorMaterial": "grey_carpet",
+      "cameraStart": {
+        "pos": [
+          3.9,
+          4.52,
+          3.6
+        ],
+        "lookAt": [
+          4.9,
+          4.3,
+          2.5
+        ]
+      }
+    },
+    {
+      "id": "garden_pool",
+      "name": "Rear Garden",
+      "floor": "ground",
+      "printedDim": "Enclosed garden: lawn, paving, timber fencing",
+      "bounds": {
+        "x0": -1.5,
+        "z0": -9.5,
+        "x1": 7.2,
+        "z1": 0
+      },
+      "floorMaterial": "lawn_paving_timber_fence",
+      "cameraStart": {
+        "pos": [
+          4.3,
+          1.72,
+          -9.8
+        ],
+        "lookAt": [
+          2.3,
+          1.05,
+          -0.6
+        ]
+      }
+    }
+  ],
+  "walls": [
+    {
+      "id": "gf_rear",
+      "floor": "ground",
+      "start": [
+        -0.2,
+        -0.1
+      ],
+      "end": [
+        5.88,
+        -0.1
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "french_door",
+          "offset": 1.68,
+          "width": 1.65,
+          "sill": 0,
+          "head": 2.18
+        }
+      ]
+    },
+    {
+      "id": "gf_left",
+      "floor": "ground",
+      "start": [
+        -0.1,
+        -0.2
+      ],
+      "end": [
+        -0.1,
+        7.52
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": []
+    },
+    {
+      "id": "gf_right",
+      "floor": "ground",
+      "start": [
+        5.78,
+        -0.2
+      ],
+      "end": [
+        5.78,
+        7.52
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 0.77,
+          "width": 1.16,
+          "sill": 0.95,
+          "head": 2.18
+        },
+        {
+          "type": "window",
+          "offset": 2.84,
+          "width": 0.58,
+          "sill": 0.95,
+          "head": 2.18
+        }
+      ]
+    },
+    {
+      "id": "gf_front_l",
+      "floor": "ground",
+      "start": [
+        -0.2,
+        7.42
+      ],
+      "end": [
+        0.93,
+        7.42
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": []
+    },
+    {
+      "id": "gf_front_r",
+      "floor": "ground",
+      "start": [
+        2.8,
+        7.42
+      ],
+      "end": [
+        5.88,
+        7.42
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "entry_door",
+          "offset": 1.96,
+          "width": 0.92,
+          "sill": 0,
+          "head": 2.15
+        }
+      ]
+    },
+    {
+      "id": "gf_bay_l",
+      "floor": "ground",
+      "start": [
+        0.93,
+        7.42
+      ],
+      "end": [
+        1.43,
+        8
+      ],
+      "thickness": 0.16,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 0.12,
+          "width": 0.54,
+          "sill": 0.62,
+          "head": 2.22
+        }
+      ]
+    },
+    {
+      "id": "gf_bay_c",
+      "floor": "ground",
+      "start": [
+        1.43,
+        8
+      ],
+      "end": [
+        2.29,
+        8
+      ],
+      "thickness": 0.16,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 0.08,
+          "width": 0.7,
+          "sill": 0.62,
+          "head": 2.22
+        }
+      ]
+    },
+    {
+      "id": "gf_bay_r",
+      "floor": "ground",
+      "start": [
+        2.29,
+        8
+      ],
+      "end": [
+        2.8,
+        7.42
+      ],
+      "thickness": 0.16,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 0.12,
+          "width": 0.54,
+          "sill": 0.62,
+          "head": 2.22
+        }
+      ]
+    },
+    {
+      "id": "gf_mid_h_l",
+      "floor": "ground",
+      "start": [
+        0,
+        3.72
+      ],
+      "end": [
+        0.54,
+        3.72
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": []
+    },
+    {
+      "id": "gf_mid_h_r",
+      "floor": "ground",
+      "start": [
+        3.26,
+        3.72
+      ],
+      "end": [
+        3.85,
+        3.72
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": []
+    },
+    {
+      "id": "gf_mid_arch",
+      "floor": "ground",
+      "start": [
+        0.54,
+        3.72
+      ],
+      "end": [
+        3.26,
+        3.72
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": [
+        {
+          "type": "arch",
+          "offset": 0,
+          "width": 2.72,
+          "sill": 0,
+          "head": 2.38
+        }
+      ]
+    },
+    {
+      "id": "gf_mid_v",
+      "floor": "ground",
+      "start": [
+        3.8,
+        3.67
+      ],
+      "end": [
+        3.8,
+        7.32
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": [
+        {
+          "type": "door",
+          "offset": 0.85,
+          "width": 0.92,
+          "sill": 0,
+          "head": 2.1
+        }
+      ]
+    },
+    {
+      "id": "gf_stair_rear",
+      "floor": "ground",
+      "start": [
+        4.75,
+        3.72
+      ],
+      "end": [
+        5.68,
+        3.72
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": []
+    },
+    {
+      "id": "gf_stair_side",
+      "floor": "ground",
+      "start": [
+        4.75,
+        3.72
+      ],
+      "end": [
+        4.75,
+        5.32
+      ],
+      "thickness": 0.08,
+      "height": 2.7,
+      "exterior": false,
+      "openings": []
+    },
+    {
+      "id": "ff_rear",
+      "floor": "first",
+      "start": [
+        -0.2,
+        -0.1
+      ],
+      "end": [
+        5.88,
+        -0.1
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 1.4,
+          "width": 1.02,
+          "sill": 0.9,
+          "head": 2.16
+        }
+      ]
+    },
+    {
+      "id": "ff_left",
+      "floor": "first",
+      "start": [
+        -0.1,
+        -0.2
+      ],
+      "end": [
+        -0.1,
+        7.52
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": []
+    },
+    {
+      "id": "ff_right",
+      "floor": "first",
+      "start": [
+        5.78,
+        -0.2
+      ],
+      "end": [
+        5.78,
+        7.52
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 1.78,
+          "width": 0.56,
+          "sill": 1.05,
+          "head": 2.16,
+          "frosted": true
+        },
+        {
+          "type": "window",
+          "offset": 2.53,
+          "width": 0.87,
+          "sill": 0.85,
+          "head": 2.16
+        }
+      ]
+    },
+    {
+      "id": "ff_front",
+      "floor": "first",
+      "start": [
+        -0.2,
+        7.42
+      ],
+      "end": [
+        5.88,
+        7.42
+      ],
+      "thickness": 0.2,
+      "height": 2.7,
+      "exterior": true,
+      "openings": [
+        {
+          "type": "window",
+          "offset": 1.31,
+          "width": 1.36,
+          "sill": 0.9,
+          "head": 2.16
+        },
+        {
+          "type": "window",
+          "offset": 4.22,
+          "width": 1,
+          "sill": 0.9,
+          "head": 2.16
+        }
+      ]
+    },
+    {
+      "id": "ff_spine",
+      "floor": "first",
+      "start": [
+        3.35,
+        0
+      ],
+      "end": [
+        3.35,
+        7.32
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": [
+        {
+          "type": "door",
+          "offset": 2.38,
+          "width": 0.92,
+          "sill": 0,
+          "head": 2.08
+        },
+        {
+          "type": "door",
+          "offset": 3.61,
+          "width": 0.91,
+          "sill": 0,
+          "head": 2.08
+        }
+      ]
+    },
+    {
+      "id": "ff_bed_div",
+      "floor": "first",
+      "start": [
+        0,
+        3.44
+      ],
+      "end": [
+        3.35,
+        3.44
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": []
+    },
+    {
+      "id": "ff_shower_div",
+      "floor": "first",
+      "start": [
+        3.35,
+        2.29
+      ],
+      "end": [
+        5.68,
+        2.29
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": [
+        {
+          "type": "door",
+          "offset": 0.05,
+          "width": 0.89,
+          "sill": 0,
+          "head": 2.08
+        }
+      ]
+    },
+    {
+      "id": "ff_box_div",
+      "floor": "first",
+      "start": [
+        3.35,
+        4.83
+      ],
+      "end": [
+        5.68,
+        4.83
+      ],
+      "thickness": 0.1,
+      "height": 2.7,
+      "exterior": false,
+      "openings": [
+        {
+          "type": "door",
+          "offset": 0.05,
+          "width": 0.89,
+          "sill": 0,
+          "head": 2.08
+        }
+      ]
+    }
+  ],
+  "stairs": {
+    "floorFrom": "ground",
+    "floorTo": "first",
+    "x0": 4.78,
+    "x1": 5.66,
+    "zBottom": 6.45,
+    "zTop": 3.8,
+    "yBottom": 0,
+    "yTop": 2.9,
+    "treads": 14,
+    "firstFloorOpening": {
+      "x0": 4.76,
+      "x1": 5.68,
+      "z0": 2.34,
+      "z1": 4.78
+    }
+  },
+  "exterior": {
+    "patio": {
+      "x0": -0.6,
+      "z0": -4.2,
+      "x1": 6.4,
+      "z1": -0.2
+    },
+    "lawn": {
+      "x0": -2,
+      "z0": -11,
+      "x1": 7.8,
+      "z1": 11
+    },
+    "pool": {
+      "x0": 1,
+      "z0": -8.6,
+      "x1": 4.8,
+      "z1": -5.2,
+      "depth": 1.35
+    },
+    "fence": {
+      "x0": -1.6,
+      "z0": -10.5,
+      "x1": 7.4,
+      "z1": 0,
+      "height": 1.85
+    }
+  }
+}
